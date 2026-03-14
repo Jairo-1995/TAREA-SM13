@@ -55,13 +55,16 @@ class AppTk:
 
         tk.Button(
             frame_btn,
-            text="Agregar Vehículo",
+            text="➕Agregar Vehículo", 
+            bg="#3641E2", fg="white",
             command=self.agregar_vehiculo
         ).grid(row=0, column=0, padx=10)
 
         tk.Button(
             frame_btn,
-            text="Limpiar",
+            text="🧹Limpiar",
+            bg="#D33636", fg="white",
+
             command=self.limpiar_campos
         ).grid(row=0, column=1, padx=10)
 
@@ -72,9 +75,9 @@ class AppTk:
             show="headings"
         )
 
-        self.tabla.heading("Placa", text="Placa")
-        self.tabla.heading("Marca", text="Marca")
-        self.tabla.heading("Propietario", text="Propietario")
+        self.tabla.heading("Placa", text="🏧Placa")
+        self.tabla.heading("Marca", text="🚗Marca")
+        self.tabla.heading("Propietario", text="👤Propietario")
 
         self.tabla.pack(fill="both", expand=True, padx=10, pady=10)
 
